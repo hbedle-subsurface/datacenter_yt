@@ -1,6 +1,27 @@
 {
  "runs": [
   {
+   "when": "2026-12-02T11:49:45+00:00",
+   "searches": 85,
+   "counties": 77,
+   "sweep_position": 27,
+   "sweep_total": 130,
+   "videos_seen": 3789,
+   "videos_rejected": 1817,
+   "new_videos": 5,
+   "tracked_videos": 611,
+   "new_comments": 16,
+   "refreshed_comments": 20014,
+   "restored_comments": 0,
+   "expired_comments": 20,
+   "total_comments": 20248,
+   "problems": [
+    "comments dIbdhatVGc0 — 404 videoNotFound",
+    "comments FUU2fkSjCPc — 404 videoNotFound",
+    "comments YKZiPUFmA2U — 404 videoNotFound"
+   ]
+  },
+  {
    "when": "2026-11-24T23:04:33+00:00",
    "searches": 85,
    "counties": 77,
@@ -482,5 +503,5 @@
    ]
   }
  ],
- "cursor": 1258
+ "cursor": 1327
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-24T23:04:33+00:00",
- "tracked": 606,
+ "updated": "2026-12-02T11:49:45+00:00",
+ "tracked": 611,
  "videos": [
   {
    "id": "2kEYcb0qmWU",
@@ -26,6 +26,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Guthrie",
     "Piedmont"
    ],
    "score": 10,
@@ -57,9 +58,15 @@
    "elsewhere": false,
    "found_by": [
     "Ada",
+    "Chickasha",
+    "Choctaw",
+    "Cleveland County",
     "Craig County",
+    "Creek County",
+    "Del City",
     "Edmond",
     "Elk City",
+    "Inola",
     "Midwest City",
     "Moore",
     "Norman",
@@ -96,6 +103,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Choctaw",
     "Edmond",
     "Midwest City",
     "national"
@@ -158,6 +166,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Choctaw",
     "national"
    ],
    "score": 10,
@@ -256,12 +265,15 @@
    "found_by": [
     "Caddo County",
     "Canadian County",
+    "Chickasha",
     "Choctaw County",
     "Cleveland County",
     "Coal County",
+    "Creek County",
     "Del City",
     "Elk City",
     "Grady County",
+    "Inola",
     "McAlester",
     "McClain County",
     "Midwest City",
@@ -710,6 +722,7 @@
    "elsewhere": false,
    "found_by": [
     "Del City",
+    "Okmulgee",
     "Piedmont",
     "national"
    ],
@@ -1398,6 +1411,8 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Cimarron County",
+    "Piedmont",
     "national"
    ],
    "score": 9,
@@ -1490,6 +1505,7 @@
    "elsewhere": false,
    "found_by": [
     "Edmond",
+    "Guthrie",
     "national"
    ],
    "score": 9,
@@ -2769,6 +2785,36 @@
    "comments": 13
   },
   {
+   "id": "VlfDKge-_90",
+   "title": "Yukon City Council Meeting on Proposed Data Center",
+   "channel": "KOKH - FOX 25",
+   "description": "FOX 25's Rob Hagan is in Yukon where city councilors are set to discuss a proposed data center and the community is preparing ...",
+   "published": "2026-06-30",
+   "url": "https://www.youtube.com/watch?v=VlfDKge-_90",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Yukon"
+   ],
+   "local_because": [
+    "town named",
+    "broadcast call letters",
+    "state inferred from station"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Yukon"
+   ],
+   "score": 9,
+   "first_seen": "2026-12-02",
+   "comments": 1
+  },
+  {
    "id": "FHmSnyHhHvA",
    "title": "AI boom raises questions in Seminole County: Are data centers welcome here?",
    "channel": "WKMG News 6 ClickOrlando",
@@ -3314,6 +3360,7 @@
     "Okmulgee County",
     "Ottawa County",
     "Owasso",
+    "Piedmont",
     "Pryor",
     "Sand Springs",
     "Sequoyah County",
@@ -4106,6 +4153,7 @@
    "found_by": [
     "Bixby",
     "Catoosa",
+    "Collinsville",
     "Glenpool",
     "Jenks",
     "Sapulpa",
@@ -4140,7 +4188,8 @@
    ],
    "elsewhere": false,
    "found_by": [
-    "Tulsa"
+    "Tulsa",
+    "national"
    ],
    "score": 9,
    "first_seen": "2026-11-03",
@@ -4315,6 +4364,7 @@
    "found_by": [
     "Bixby",
     "Catoosa",
+    "Collinsville",
     "Glenpool",
     "Jenks",
     "Sapulpa",
@@ -4914,10 +4964,15 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Bethany",
+    "Del City",
     "Edmond",
     "Moore",
+    "Mustang",
+    "Newcastle",
     "Norman",
     "Oklahoma City",
+    "Piedmont",
     "national"
    ],
    "score": 8,
@@ -4945,7 +5000,12 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Bethany",
+    "Del City",
+    "Mustang",
+    "Newcastle",
     "Oklahoma City",
+    "Piedmont",
     "national"
    ],
    "score": 8,
@@ -5228,8 +5288,10 @@
     "Caddo County",
     "Canadian County",
     "Catoosa",
+    "Cherokee County",
     "Choctaw",
     "Cleveland County",
+    "Collinsville",
     "Coweta",
     "Creek County",
     "Enid",
@@ -5596,7 +5658,7 @@
    ],
    "score": 8,
    "first_seen": "2026-09-14",
-   "comments": 408,
+   "comments": 407,
    "description": "A water line leak this week in El Reno, Oklahoma, which has cost residents more than three million gallons of water, has been ..."
   },
   {
@@ -6325,6 +6387,7 @@
     "Chickasha",
     "Choctaw",
     "Choctaw County",
+    "Claremore",
     "Cleveland County",
     "Coal County",
     "Collinsville",
@@ -7291,6 +7354,7 @@
     "Collinsville",
     "Comanche County",
     "Cotton County",
+    "Coweta",
     "Creek County",
     "Custer County",
     "Del City",
@@ -7440,7 +7504,7 @@
    ],
    "score": 8,
    "first_seen": "2026-09-22",
-   "comments": 230
+   "comments": 229
   },
   {
    "id": "14c3rNCo2uA",
@@ -7914,6 +7978,7 @@
    "found_by": [
     "Bixby",
     "Catoosa",
+    "Collinsville",
     "Glenpool",
     "Jenks",
     "Muskogee County",
@@ -8067,6 +8132,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Cherokee County",
     "Coweta",
     "Logan County",
     "Muskogee",
@@ -8204,6 +8270,36 @@
    "comments": 0
   },
   {
+   "id": "PIMke4c1Xe8",
+   "title": "Proposed data center returns to Luther despite objections",
+   "channel": "KOKH - FOX 25",
+   "description": "Despite objections from community leaders, a proposed data center is back on the table in Luther.",
+   "published": "2026-11-17",
+   "url": "https://www.youtube.com/watch?v=PIMke4c1Xe8",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Luther"
+   ],
+   "local_because": [
+    "town named",
+    "broadcast call letters",
+    "state inferred from station"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Luther"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-02",
+   "comments": 3
+  },
+  {
    "id": "5WsJGpMub2I",
    "title": "nowata data center moratorium",
    "channel": "KJRH -TV | Tulsa | Channel 2",
@@ -8224,6 +8320,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Craig County",
     "Nowata County",
     "national"
    ],
@@ -8372,6 +8469,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Del City",
     "national"
    ],
    "score": 7,
@@ -9688,7 +9786,8 @@
     "Okfuskee County",
     "Okmulgee",
     "Okmulgee County",
-    "Tulsa County"
+    "Tulsa County",
+    "national"
    ],
    "score": 7,
    "first_seen": "2026-09-22",
@@ -9755,7 +9854,7 @@
    ],
    "score": 7,
    "first_seen": "2026-09-22",
-   "comments": 2245
+   "comments": 2244
   },
   {
    "id": "o5kO9p0qzUk",
@@ -9920,6 +10019,7 @@
    "elsewhere": false,
    "found_by": [
     "Mustang",
+    "Newcastle",
     "Yukon",
     "national"
    ],
@@ -10208,6 +10308,7 @@
     "Altus",
     "Bartlesville",
     "Carter County",
+    "Chickasha",
     "Custer County",
     "Duncan",
     "Guymon",
@@ -10993,6 +11094,7 @@
    "elsewhere": false,
    "found_by": [
     "Bixby",
+    "Collinsville",
     "Glenpool",
     "Jenks",
     "Sapulpa",
@@ -11086,6 +11188,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Coweta",
     "Mustang",
     "Oklahoma City",
     "Stillwater",
@@ -11215,6 +11318,7 @@
    "found_by": [
     "Blanchard",
     "Catoosa",
+    "Chickasha",
     "Claremore",
     "Coweta",
     "Mayes County",
@@ -11577,6 +11681,7 @@
     "Okmulgee County",
     "Osage County",
     "Pawnee County",
+    "Pryor",
     "Rogers County",
     "Sand Springs",
     "Sapulpa",
@@ -11869,6 +11974,7 @@
    "found_by": [
     "Catoosa",
     "Claremore",
+    "Coweta",
     "Mustang",
     "Owasso",
     "Stillwater",
@@ -12377,6 +12483,7 @@
     "Okmulgee County",
     "Ottawa County",
     "Owasso",
+    "Piedmont",
     "Ponca City",
     "Pontotoc County",
     "Pottawatomie County",
@@ -12681,6 +12788,7 @@
    "found_by": [
     "Bixby",
     "Catoosa",
+    "Collinsville",
     "Glenpool",
     "Jenks",
     "Muskogee County",
@@ -12948,11 +13056,12 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Del City",
     "national"
    ],
    "score": 6,
    "first_seen": "2026-11-24",
-   "comments": 1
+   "comments": 3
   },
   {
    "id": "FkXqVAxmdkw",
@@ -12981,7 +13090,7 @@
    ],
    "score": 6,
    "first_seen": "2026-11-24",
-   "comments": 4
+   "comments": 5
   },
   {
    "id": "Fk6CtzvEeIE",
@@ -13009,6 +13118,7 @@
     "Ada",
     "Coweta",
     "Delaware County",
+    "Elk City",
     "Wagoner",
     "Wagoner County",
     "national"
@@ -13040,7 +13150,10 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Canadian County",
+    "Cleveland County",
     "Edmond",
+    "Guthrie",
     "Kingfisher County",
     "Lincoln County",
     "Logan County",
@@ -13076,6 +13189,7 @@
    "elsewhere": false,
    "found_by": [
     "Enid",
+    "Okmulgee",
     "Yukon"
    ],
    "score": 6,
@@ -13133,15 +13247,22 @@
    "elsewhere": false,
    "found_by": [
     "Ada",
+    "Bethany",
+    "Canadian County",
+    "Choctaw",
+    "Cleveland County",
     "Grady County",
+    "Guthrie",
     "Kingfisher County",
     "Lincoln County",
     "Logan County",
     "McClain County",
     "Moore",
+    "Newcastle",
     "Norman",
     "Payne County",
-    "Pottawatomie County"
+    "Pottawatomie County",
+    "Shawnee"
    ],
    "score": 6,
    "first_seen": "2026-11-17",
@@ -13481,6 +13602,7 @@
    "elsewhere": false,
    "found_by": [
     "Kiowa County",
+    "McAlester",
     "Pittsburg County",
     "national"
    ],
@@ -13512,6 +13634,7 @@
    "elsewhere": false,
    "found_by": [
     "Kiowa County",
+    "McAlester",
     "Pittsburg County",
     "national"
    ],
@@ -13909,6 +14032,7 @@
     "Canadian County",
     "Carter County",
     "Cherokee County",
+    "Chickasha",
     "Choctaw County",
     "Cleveland County",
     "Coal County",
@@ -14143,11 +14267,12 @@
    "elsewhere": false,
    "found_by": [
     "Ardmore",
+    "Del City",
     "Love County"
    ],
    "score": 6,
    "first_seen": "2026-10-31",
-   "comments": 527
+   "comments": 532
   },
   {
    "id": "-2yrHYFJUBE",
@@ -14316,7 +14441,7 @@
    ],
    "score": 6,
    "first_seen": "2026-09-14",
-   "comments": 1118,
+   "comments": 1117,
    "description": "They built their dream home on family property. Now, a massive data center could rise just 300 feet away—and they fear what it ..."
   },
   {
@@ -14677,6 +14802,7 @@
     "Newcastle",
     "Norman",
     "Okfuskee County",
+    "Okmulgee",
     "Osage County",
     "Pawnee County",
     "Payne County",
@@ -15240,6 +15366,7 @@
     "Bartlesville",
     "Caddo County",
     "Carter County",
+    "Chickasha",
     "Choctaw County",
     "Claremore",
     "Comanche County",
@@ -15741,7 +15868,7 @@
    ],
    "score": 6,
    "first_seen": "2026-09-15",
-   "comments": 5,
+   "comments": 6,
    "description": "OKLAHOMA CITY METRO BREAKING REAL ESTATE & DEVELOPMENT NEWS! Yukon politics just descended into absolute ..."
   },
   {
@@ -15959,6 +16086,7 @@
     "Caddo County",
     "Carter County",
     "Cherokee County",
+    "Chickasha",
     "Choctaw",
     "Choctaw County",
     "Comanche County",
@@ -17333,6 +17461,7 @@
    "found_by": [
     "Bixby",
     "Carter County",
+    "Coweta",
     "Creek County",
     "Love County",
     "Mayes County",
@@ -17436,6 +17565,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Coweta",
     "Pryor",
     "Stillwater",
     "national"
@@ -17973,6 +18103,7 @@
     "Lincoln County",
     "Logan County",
     "Love County",
+    "Luther",
     "Major County",
     "Marshall County",
     "Mayes County",
@@ -18305,6 +18436,7 @@
     "Weatherford",
     "Woods County",
     "Woodward",
+    "Yukon",
     "national"
    ],
    "score": 6,
@@ -18774,6 +18906,7 @@
    "found_by": [
     "Bixby",
     "Cherokee County",
+    "Collinsville",
     "Glenpool",
     "Jenks",
     "Mayes County",
@@ -18816,6 +18949,7 @@
    "found_by": [
     "Adair County",
     "Cherokee County",
+    "Choctaw County",
     "Delaware County",
     "national"
    ],
@@ -19002,6 +19136,36 @@
    "comments": 2
   },
   {
+   "id": "QfXosQUKxys",
+   "title": "What’s Changing in Tulsa: Data Centers, the Inola Smelter, Building Science & El Niño | Ep 58",
+   "channel": "Health & Home with Holly Jean Mullen",
+   "description": "Tulsa real estate is shifting, major industrial projects are moving in, and I'm looking at homes very differently than I was a year ago.",
+   "published": "2026-11-23",
+   "url": "https://www.youtube.com/watch?v=QfXosQUKxys",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Tulsa",
+    "Inola"
+   ],
+   "local_because": [
+    "town named",
+    "state inferred from town"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Inola"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-02",
+   "comments": 0
+  },
+  {
    "id": "d-3E8Ae7Q9s",
    "title": "Activists explain pushback against data center projects across Oklahoma",
    "channel": "FOX23 News Tulsa",
@@ -19025,6 +19189,68 @@
    ],
    "score": 5,
    "first_seen": "2026-11-24",
+   "comments": 1
+  },
+  {
+   "id": "yiIjUSRKIyE",
+   "title": "How Google's data center investment has impacted Pryor schools",
+   "channel": "FOX23 News Tulsa",
+   "description": "While some communities are weighing promises from data center developers, the City of Pryor has already spent years seeing ...",
+   "published": "2026-11-18",
+   "url": "https://www.youtube.com/watch?v=yiIjUSRKIyE",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Pryor"
+   ],
+   "local_because": [
+    "town named",
+    "state inferred from station"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Pryor"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-02",
+   "comments": 3
+  },
+  {
+   "id": "bLW_tAFzVdA",
+   "title": "News 9 On the Go AM | November 11, 2026",
+   "channel": "Oklahoma's Own",
+   "description": "The OKC City Council has voted to extend the data center moratorium for the metro area until the end of 2027. The Council voted ...",
+   "published": "2026-11-11",
+   "url": "https://www.youtube.com/watch?v=bLW_tAFzVdA",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Bethany",
+    "Choctaw",
+    "Durant",
+    "Grady County",
+    "Newcastle",
+    "Shawnee",
+    "Wagoner",
+    "national"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-02",
    "comments": 1
   },
   {
@@ -19081,7 +19307,7 @@
    ],
    "score": 5,
    "first_seen": "2026-11-03",
-   "comments": 53
+   "comments": 56
   },
   {
    "id": "c_0Kh2WdPuE",
@@ -19110,6 +19336,8 @@
     "Canadian County",
     "Catoosa",
     "Cleveland County",
+    "Collinsville",
+    "Coweta",
     "Creek County",
     "Durant",
     "Glenpool",
@@ -19157,6 +19385,7 @@
    "found_by": [
     "Bixby",
     "Catoosa",
+    "Collinsville",
     "Glenpool",
     "Jenks",
     "Sapulpa",
@@ -19355,6 +19584,7 @@
    "elsewhere": false,
    "found_by": [
     "Bixby",
+    "Collinsville",
     "Glenpool",
     "Haskell County",
     "Hughes County",
@@ -19403,6 +19633,7 @@
    "found_by": [
     "Bixby",
     "Catoosa",
+    "Collinsville",
     "Coweta",
     "Creek County",
     "Glenpool",
@@ -19963,6 +20194,7 @@
     "Claremore",
     "Collinsville",
     "Coweta",
+    "Creek County",
     "Glenpool",
     "Jenks",
     "Major County",
@@ -20279,6 +20511,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Collinsville",
     "Glenpool",
     "Skiatook",
     "Tulsa",
@@ -20403,6 +20636,7 @@
    "elsewhere": false,
    "found_by": [
     "Bixby",
+    "Collinsville",
     "Glenpool",
     "Jenks",
     "Norman",
@@ -21686,6 +21920,7 @@
     "McIntosh County",
     "Muskogee",
     "Muskogee County",
+    "Mustang",
     "Okmulgee",
     "Okmulgee County",
     "Owasso",
@@ -22035,7 +22270,8 @@
    "found_by": [
     "Ada",
     "Beaver County",
-    "Delaware County"
+    "Delaware County",
+    "Elk City"
    ],
    "score": 4,
    "first_seen": "2026-11-17",
@@ -22061,7 +22297,8 @@
    ],
    "elsewhere": false,
    "found_by": [
-    "El Reno"
+    "El Reno",
+    "Yukon"
    ],
    "score": 4,
    "first_seen": "2026-11-17",
@@ -22088,7 +22325,9 @@
    ],
    "elsewhere": false,
    "found_by": [
-    "Elk City"
+    "Del City",
+    "Elk City",
+    "national"
    ],
    "score": 4,
    "first_seen": "2026-11-17",
@@ -22466,6 +22705,7 @@
    "found_by": [
     "Bixby",
     "Catoosa",
+    "Collinsville",
     "Coweta",
     "Glenpool",
     "Jenks",
@@ -22535,6 +22775,7 @@
    "found_by": [
     "Bixby",
     "Catoosa",
+    "Collinsville",
     "Glenpool",
     "Jenks",
     "Sapulpa",
@@ -22903,12 +23144,14 @@
    "found_by": [
     "Bixby",
     "Catoosa",
+    "Chickasha",
     "Claremore",
     "Collinsville",
     "Coweta",
     "Creek County",
     "Del City",
     "Glenpool",
+    "Inola",
     "Jenks",
     "Mayes County",
     "McIntosh County",
@@ -23066,7 +23309,7 @@
    ],
    "score": 4,
    "first_seen": "2026-09-27",
-   "comments": 224
+   "comments": 225
   },
   {
    "id": "W8cRqkycdsw",
@@ -23189,7 +23432,9 @@
     "Coal County",
     "Comanche County",
     "Cotton County",
+    "Creek County",
     "Custer County",
+    "Del City",
     "Duncan",
     "Durant",
     "Elk City",
@@ -23197,6 +23442,7 @@
     "Grant County",
     "Guymon",
     "Hughes County",
+    "Inola",
     "Jefferson County",
     "Lawton",
     "Le Flore County",
@@ -24316,6 +24562,7 @@
     "Bixby",
     "Catoosa",
     "Cherokee County",
+    "Collinsville",
     "Glenpool",
     "Jenks",
     "Mayes County",
@@ -24661,6 +24908,8 @@
    "elsewhere": false,
    "found_by": [
     "Bixby",
+    "Catoosa",
+    "Collinsville",
     "Coweta",
     "Glenpool",
     "Jenks",
