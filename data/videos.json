@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T11:49:45+00:00",
- "tracked": 611,
+ "updated": "2026-12-09T00:07:26+00:00",
+ "tracked": 623,
  "videos": [
   {
    "id": "2kEYcb0qmWU",
@@ -67,10 +67,12 @@
     "Edmond",
     "Elk City",
     "Inola",
+    "Lincoln County",
     "Midwest City",
     "Moore",
     "Norman",
     "Oklahoma City",
+    "Pottawatomie County",
     "Stillwater",
     "Texas County",
     "national"
@@ -167,6 +169,8 @@
    "elsewhere": false,
    "found_by": [
     "Choctaw",
+    "Edmond",
+    "Midwest City",
     "national"
    ],
    "score": 10,
@@ -1386,6 +1390,36 @@
    "first_seen": "2026-09-15",
    "comments": 8,
    "description": "Yukon residents raise concerns over proposed data center and water use KOCO News 5 is your home for Oklahoma breaking ..."
+  },
+  {
+   "id": "NEXPaxX2unw",
+   "title": "Piedmont council approves data center rezoning proposals despite residents' concerns",
+   "channel": "KOKH - FOX 25",
+   "description": "The Piedmont City Council approved rezoning requests for two proposed data centers Thursday night, moving both projects ...",
+   "published": "2026-12-04",
+   "url": "https://www.youtube.com/watch?v=NEXPaxX2unw",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Piedmont"
+   ],
+   "local_because": [
+    "town named",
+    "broadcast call letters",
+    "state inferred from station"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 9,
+   "first_seen": "2026-12-09",
+   "comments": 0
   },
   {
    "id": "yEHQ70HigOg",
@@ -2782,7 +2816,7 @@
    ],
    "score": 9,
    "first_seen": "2026-09-22",
-   "comments": 13
+   "comments": 12
   },
   {
    "id": "VlfDKge-_90",
@@ -3006,6 +3040,7 @@
     "Custer County",
     "Duncan",
     "Durant",
+    "Edmond",
     "Glenpool",
     "Grant County",
     "Guymon",
@@ -3183,6 +3218,7 @@
     "Jenks",
     "Luther",
     "Mayes County",
+    "Muskogee County",
     "Okmulgee County",
     "Osage County",
     "Pawnee County",
@@ -3998,7 +4034,7 @@
    ],
    "score": 9,
    "first_seen": "2026-09-14",
-   "comments": 450,
+   "comments": 448,
    "description": "A community meeting hosted by a company behind a controversial data center proposal in Yukon and other Oklahoma cities ..."
   },
   {
@@ -4284,6 +4320,7 @@
     "Pontotoc County",
     "Pottawatomie County",
     "Pryor",
+    "Rogers County",
     "Sapulpa",
     "Seminole County",
     "Sequoyah County",
@@ -4292,6 +4329,7 @@
     "Texas County",
     "Tillman County",
     "Tulsa",
+    "Wagoner County",
     "Washington County",
     "Washita County",
     "Weatherford",
@@ -4937,6 +4975,7 @@
    "found_by": [
     "Edmond",
     "Oklahoma City",
+    "Tulsa",
     "national"
    ],
    "score": 8,
@@ -5002,10 +5041,14 @@
    "found_by": [
     "Bethany",
     "Del City",
+    "Edmond",
+    "Moore",
     "Mustang",
     "Newcastle",
+    "Norman",
     "Oklahoma City",
     "Piedmont",
+    "Yukon",
     "national"
    ],
    "score": 8,
@@ -5294,6 +5337,7 @@
     "Collinsville",
     "Coweta",
     "Creek County",
+    "Edmond",
     "Enid",
     "Glenpool",
     "Grady County",
@@ -5318,6 +5362,7 @@
     "Sapulpa",
     "Shawnee",
     "Skiatook",
+    "Texas County",
     "Wagoner County",
     "national"
    ],
@@ -5384,10 +5429,12 @@
     "El Reno",
     "Enid",
     "Hughes County",
+    "Kingfisher County",
     "Le Flore County",
     "Lincoln County",
     "Logan County",
     "Luther",
+    "McClain County",
     "Okmulgee County",
     "Sequoyah County",
     "Woodward County",
@@ -5658,7 +5705,7 @@
    ],
    "score": 8,
    "first_seen": "2026-09-14",
-   "comments": 407,
+   "comments": 408,
    "description": "A water line leak this week in El Reno, Oklahoma, which has cost residents more than three million gallons of water, has been ..."
   },
   {
@@ -5927,6 +5974,7 @@
     "Cherokee County",
     "Del City",
     "Luther",
+    "Oklahoma County",
     "Okmulgee",
     "Okmulgee County",
     "Seminole County",
@@ -6057,6 +6105,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "McIntosh County",
     "Okfuskee County",
     "Okmulgee",
     "Okmulgee County"
@@ -8061,6 +8110,7 @@
     "Moore",
     "Mustang",
     "Norman",
+    "Owasso",
     "Pryor",
     "Stillwater",
     "national"
@@ -8211,6 +8261,62 @@
    "description": "An $800 million data center could be coming to east Tulsa if city councilors approve a tax incentive district. This comes at a time ..."
   },
   {
+   "id": "Aj5KH8NriQ4",
+   "title": "Oklahoma water leaders weigh data center demand at governor’s water conference",
+   "channel": "KOKH - FOX 25",
+   "description": "As Oklahoma plans for its future water needs, state water leaders and lawmakers are turning their attention to a growing industry ...",
+   "published": "2026-12-03",
+   "url": "https://www.youtube.com/watch?v=Aj5KH8NriQ4",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named",
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Norman",
+    "national"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-09",
+   "comments": 0
+  },
+  {
+   "id": "Iv3uEJ8Is24",
+   "title": "Oklahoma water leaders weigh data center demand at governor’s water conference",
+   "channel": "KOKH - FOX 25",
+   "description": "As Oklahoma plans for its future water needs, state water leaders and lawmakers are turning their attention to a growing industry ...",
+   "published": "2026-12-03",
+   "url": "https://www.youtube.com/watch?v=Iv3uEJ8Is24",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named",
+    "broadcast call letters"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Norman",
+    "national"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-09",
+   "comments": 0
+  },
+  {
    "id": "vglUiGFv8Xc",
    "title": "11-17-26 | Public Comments Situation",
    "channel": "No Data Centers in Enid",
@@ -8238,6 +8344,35 @@
    "score": 7,
    "first_seen": "2026-11-24",
    "comments": 2
+  },
+  {
+   "id": "CxVGNQv9Ae4",
+   "title": "Yukon's Mayor Recalled",
+   "channel": "Oklahoma News Report",
+   "description": "Yukon Mayor Recall-The majority of voters nationwide oppose the construction of AI data centers, which might have been a ...",
+   "published": "2026-11-23",
+   "url": "https://www.youtube.com/watch?v=CxVGNQv9Ae4",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Yukon"
+   ],
+   "local_because": [
+    "town named",
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Kingfisher County"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-09",
+   "comments": 86
   },
   {
    "id": "0Oz3S-Rcfnk",
@@ -8322,6 +8457,7 @@
    "found_by": [
     "Craig County",
     "Nowata County",
+    "Rogers County",
     "national"
    ],
    "score": 7,
@@ -8792,6 +8928,36 @@
    "score": 7,
    "first_seen": "2026-09-24",
    "comments": 6
+  },
+  {
+   "id": "UDrYaYnhq-M",
+   "title": "Sequoyah Public Schools set to receive largest share of Claremore data center PILOT payments",
+   "channel": "KJRH -TV | Tulsa | Channel 2",
+   "description": "Sequoyah Public Schools set to receive largest share of Claremore data center PILOT payments.",
+   "published": "2026-09-12",
+   "url": "https://www.youtube.com/watch?v=UDrYaYnhq-M",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Claremore"
+   ],
+   "local_because": [
+    "town named",
+    "broadcast call letters",
+    "state inferred from station"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Sequoyah County"
+   ],
+   "score": 7,
+   "first_seen": "2026-12-09",
+   "comments": 0
   },
   {
    "id": "LNEtaVrtMRU",
@@ -9854,7 +10020,7 @@
    ],
    "score": 7,
    "first_seen": "2026-09-22",
-   "comments": 2244
+   "comments": 2237
   },
   {
    "id": "o5kO9p0qzUk",
@@ -9913,7 +10079,8 @@
    "found_by": [
     "McIntosh County",
     "Okfuskee County",
-    "Okmulgee"
+    "Okmulgee",
+    "Okmulgee County"
    ],
    "score": 7,
    "first_seen": "2026-09-22",
@@ -10153,7 +10320,7 @@
    ],
    "score": 7,
    "first_seen": "2026-09-22",
-   "comments": 2
+   "comments": 3
   },
   {
    "id": "CYlL5_TjJVA",
@@ -10434,6 +10601,7 @@
     "Choctaw",
     "Guthrie",
     "Luther",
+    "Midwest City",
     "Moore",
     "Newcastle",
     "Shawnee"
@@ -10750,7 +10918,7 @@
    ],
    "score": 7,
    "first_seen": "2026-09-15",
-   "comments": 53,
+   "comments": 51,
    "description": "Bill to protect ratepayers from data center utility costs hits snag Stay informed about Oklahoma news and weather! Follow KFOR ..."
   },
   {
@@ -10968,6 +11136,7 @@
     "Jenks",
     "Mayes County",
     "Miami",
+    "Muskogee",
     "Muskogee County",
     "Osage County",
     "Pawnee County",
@@ -11191,6 +11360,7 @@
     "Coweta",
     "Mustang",
     "Oklahoma City",
+    "Owasso",
     "Stillwater",
     "Yukon",
     "national"
@@ -11486,7 +11656,8 @@
     "Bixby",
     "Sand Springs",
     "Sapulpa",
-    "Skiatook"
+    "Skiatook",
+    "Tulsa"
    ],
    "score": 7,
    "first_seen": "2026-09-24",
@@ -11859,7 +12030,7 @@
    ],
    "score": 7,
    "first_seen": "2026-09-14",
-   "comments": 45,
+   "comments": 37,
    "description": "Residents living near proposed data centers across Oklahoma are raising concerns about how the massive facilities could impact ..."
   },
   {
@@ -12668,6 +12839,7 @@
     "McIntosh County",
     "Muskogee",
     "Muskogee County",
+    "Okmulgee County",
     "Rogers County",
     "Sequoyah County",
     "Tulsa County",
@@ -13034,6 +13206,35 @@
    "comments": 2
   },
   {
+   "id": "f-nxLbTbprU",
+   "title": "Arrested for Talking 30 Seconds Too Long — Then the City Wanted $17,125 for the Video",
+   "channel": "Sworn vs Seen",
+   "description": "February 17, 2026. Claremore, Oklahoma. The city council chamber is packed over Project Mustang, a proposed data center.",
+   "published": "2026-12-03",
+   "url": "https://www.youtube.com/watch?v=f-nxLbTbprU",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Claremore"
+   ],
+   "local_because": [
+    "town named",
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-09",
+   "comments": 0
+  },
+  {
    "id": "dpYYQ2gfzZs",
    "title": "In Depth: Why Oklahomans should prepare to see more data center proposals",
    "channel": "FOX23 News Tulsa",
@@ -13056,12 +13257,55 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Bixby",
     "Del City",
+    "Jenks",
+    "Mayes County",
+    "Muskogee County",
+    "Oklahoma City",
+    "Okmulgee County",
+    "Osage County",
+    "Owasso",
+    "Pawnee County",
+    "Rogers County",
+    "Texas County",
+    "Tulsa",
+    "Tulsa County",
+    "Wagoner County",
     "national"
    ],
    "score": 6,
    "first_seen": "2026-11-24",
    "comments": 3
+  },
+  {
+   "id": "1xGE5u_aks8",
+   "title": "News 9 On the Go PM | November 23, 2026",
+   "channel": "Oklahoma's Own",
+   "description": "Enid mayor David Mason spoke out after city commission members were targets of threats over a proposed data center.",
+   "published": "2026-11-23",
+   "url": "https://www.youtube.com/watch?v=1xGE5u_aks8",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [
+    "Enid"
+   ],
+   "local_because": [
+    "town named",
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Ottawa County"
+   ],
+   "score": 6,
+   "first_seen": "2026-12-09",
+   "comments": 0
   },
   {
    "id": "FkXqVAxmdkw",
@@ -13090,7 +13334,7 @@
    ],
    "score": 6,
    "first_seen": "2026-11-24",
-   "comments": 5
+   "comments": 6
   },
   {
    "id": "Fk6CtzvEeIE",
@@ -13119,6 +13363,8 @@
     "Coweta",
     "Delaware County",
     "Elk City",
+    "Muskogee County",
+    "Rogers County",
     "Wagoner",
     "Wagoner County",
     "national"
@@ -13251,12 +13497,14 @@
     "Canadian County",
     "Choctaw",
     "Cleveland County",
+    "Edmond",
     "Grady County",
     "Guthrie",
     "Kingfisher County",
     "Lincoln County",
     "Logan County",
     "McClain County",
+    "Midwest City",
     "Moore",
     "Newcastle",
     "Norman",
@@ -13731,6 +13979,7 @@
     "Muskogee County",
     "Nowata County",
     "Ottawa County",
+    "Owasso",
     "Pryor",
     "Rogers County",
     "Wagoner",
@@ -14272,7 +14521,7 @@
    ],
    "score": 6,
    "first_seen": "2026-10-31",
-   "comments": 532
+   "comments": 525
   },
   {
    "id": "-2yrHYFJUBE",
@@ -14441,7 +14690,7 @@
    ],
    "score": 6,
    "first_seen": "2026-09-14",
-   "comments": 1117,
+   "comments": 1116,
    "description": "They built their dream home on family property. Now, a massive data center could rise just 300 feet away—and they fear what it ..."
   },
   {
@@ -14542,7 +14791,7 @@
    ],
    "score": 6,
    "first_seen": "2026-09-15",
-   "comments": 53,
+   "comments": 51,
    "description": "A data center campus would mean millions for an Oklahoma town. One family faces the human cost KOCO News 5 is your home ..."
   },
   {
@@ -14628,6 +14877,7 @@
     "Choctaw",
     "Cleveland County",
     "Del City",
+    "Edmond",
     "Grady County",
     "Guthrie",
     "Kingfisher County",
@@ -15071,6 +15321,7 @@
     "Muskogee",
     "Muskogee County",
     "Okfuskee County",
+    "Oklahoma City",
     "Okmulgee",
     "Okmulgee County",
     "Osage County",
@@ -15427,7 +15678,7 @@
    ],
    "score": 6,
    "first_seen": "2026-09-22",
-   "comments": 1099
+   "comments": 1123
   },
   {
    "id": "VV-gktZfFNY",
@@ -16413,6 +16664,7 @@
     "Guthrie",
     "Kingfisher County",
     "McClain County",
+    "Midwest City",
     "Moore",
     "Newcastle",
     "Payne County",
@@ -18344,6 +18596,7 @@
     "Beaver County",
     "Bixby",
     "Blanchard",
+    "Broken Arrow",
     "Bryan County",
     "Caddo County",
     "Canadian County",
@@ -19159,7 +19412,8 @@
    ],
    "elsewhere": false,
    "found_by": [
-    "Inola"
+    "Inola",
+    "Jenks"
    ],
    "score": 5,
    "first_seen": "2026-12-02",
@@ -19214,6 +19468,7 @@
    ],
    "elsewhere": false,
    "found_by": [
+    "Mayes County",
     "Pryor"
    ],
    "score": 5,
@@ -19241,10 +19496,19 @@
    "elsewhere": false,
    "found_by": [
     "Bethany",
+    "Broken Arrow",
     "Choctaw",
     "Durant",
     "Grady County",
+    "Kingfisher County",
+    "Lincoln County",
+    "Logan County",
+    "Major County",
+    "McClain County",
+    "Midwest City",
     "Newcastle",
+    "Payne County",
+    "Pottawatomie County",
     "Shawnee",
     "Wagoner",
     "national"
@@ -19303,7 +19567,8 @@
    ],
    "elsewhere": false,
    "found_by": [
-    "Enid"
+    "Enid",
+    "Lawton"
    ],
    "score": 5,
    "first_seen": "2026-11-03",
@@ -19469,6 +19734,7 @@
     "Stephens County",
     "Tahlequah",
     "Texas County",
+    "Tulsa",
     "Tulsa County",
     "Washington County",
     "Washita County",
@@ -19554,7 +19820,8 @@
     "Jenks",
     "Owasso",
     "Sapulpa",
-    "Skiatook"
+    "Skiatook",
+    "Tulsa"
    ],
    "score": 5,
    "first_seen": "2026-10-13",
@@ -19602,7 +19869,8 @@
     "Rogers County",
     "Sapulpa",
     "Skiatook",
-    "Wagoner County"
+    "Wagoner County",
+    "Washington County"
    ],
    "score": 5,
    "first_seen": "2026-10-20",
@@ -20209,6 +20477,7 @@
     "Sapulpa",
     "Skiatook",
     "Tulsa",
+    "Tulsa County",
     "Wagoner County",
     "Washington County"
    ],
@@ -20370,6 +20639,7 @@
    "elsewhere": false,
    "found_by": [
     "McIntosh County",
+    "Okfuskee County",
     "Okmulgee"
    ],
    "score": 5,
@@ -21325,6 +21595,7 @@
     "El Reno",
     "Elk City",
     "Ellis County",
+    "Enid",
     "Garfield County",
     "Garvin County",
     "Glenpool",
@@ -21401,7 +21672,7 @@
    ],
    "score": 5,
    "first_seen": "2026-09-14",
-   "comments": 1939,
+   "comments": 1704,
    "description": ""
   },
   {
@@ -21463,6 +21734,7 @@
     "Sand Springs",
     "Sapulpa",
     "Skiatook",
+    "Tulsa",
     "national"
    ],
    "score": 5,
@@ -21925,6 +22197,7 @@
     "Okmulgee County",
     "Owasso",
     "Rogers County",
+    "Seminole County",
     "Sequoyah County",
     "Stillwater",
     "Tulsa",
@@ -22050,6 +22323,32 @@
    "score": 5,
    "first_seen": "2026-09-22",
    "comments": 2
+  },
+  {
+   "id": "KLE9-YXEoAo",
+   "title": "AI Data Centers: Oklahoma's Energy & Water Revolution",
+   "channel": "The Grizzled Geologist Podcast",
+   "description": "AI, energy, water, carbon capture—what if it was all one integrated system? In this clip from The Grizzled Geologist Podcast, we ...",
+   "published": "2025-06-13",
+   "url": "https://www.youtube.com/watch?v=KLE9-YXEoAo",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "national"
+   ],
+   "score": 5,
+   "first_seen": "2026-12-09",
+   "comments": 1
   },
   {
    "id": "J-MF_HBp0vM",
@@ -22193,6 +22492,58 @@
    "score": 5,
    "first_seen": "2026-11-03",
    "comments": 2
+  },
+  {
+   "id": "bZEuZ_o0IcA",
+   "title": "How Seminole Nation Killed a Data Center NDA in 5 Days",
+   "channel": "The Hum",
+   "description": "The Seminole Nation in Oklahoma has made international headlines with their unanimously passed ban on AI data centers on ...",
+   "published": "2026-11-28",
+   "url": "https://www.youtube.com/watch?v=bZEuZ_o0IcA",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Shawnee"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-09",
+   "comments": 9
+  },
+  {
+   "id": "H8vekEqOjdc",
+   "title": "‘Ask your auntie, not AI’: How Seminole Nation permanently banned data centers",
+   "channel": "The Hum",
+   "description": "The Seminole Nation in Oklahoma has made international headlines with their unanimously passed ban on AI data centers on ...",
+   "published": "2026-11-27",
+   "url": "https://www.youtube.com/watch?v=H8vekEqOjdc",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Shawnee"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-09",
+   "comments": 0
   },
   {
    "id": "ZAv726TbMbQ",
@@ -22468,7 +22819,7 @@
    ],
    "score": 4,
    "first_seen": "2026-11-03",
-   "comments": 6
+   "comments": 7
   },
   {
    "id": "9NGBlyy2524",
@@ -22755,6 +23106,33 @@
    "comments": 4
   },
   {
+   "id": "eNYdVS9o1lo",
+   "title": "New Pennsylvania data center rules (do they hurt KEEL?) | Google site in Oklahoma under fire",
+   "channel": "Blockspace",
+   "description": "Welcome back to The Blockspace Podcast! Today's show centers on a single theme: the data center culture war. We open with a ...",
+   "published": "2026-08-19",
+   "url": "https://www.youtube.com/watch?v=eNYdVS9o1lo",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma",
+    "Pennsylvania"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Love County"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-09",
+   "comments": 31
+  },
+  {
    "id": "r6gTNbytuOs",
    "title": "Cherokee Nation bans hyperscale Data Centers on its lands",
    "channel": "Rebecca Bradley Smith",
@@ -22778,6 +23156,7 @@
     "Collinsville",
     "Glenpool",
     "Jenks",
+    "Owasso",
     "Sapulpa",
     "Skiatook",
     "national"
@@ -23636,6 +24015,32 @@
    "first_seen": "2026-09-14",
    "comments": 12,
    "description": "The agreement between Google and OG&E is very similar to the legislation signed into law meant to protect consumers as more ..."
+  },
+  {
+   "id": "qo5hPuDGFT4",
+   "title": "the TICK MAP US THE DATA CENTER MAP #Oklahoma #the #fyp #datacenter #tick",
+   "channel": "Nobody",
+   "description": "",
+   "published": "2026-05-26",
+   "url": "https://www.youtube.com/watch?v=qo5hPuDGFT4",
+   "topics": [
+    "data_center"
+   ],
+   "counties": [],
+   "states": [
+    "Oklahoma"
+   ],
+   "towns": [],
+   "local_because": [
+    "state named"
+   ],
+   "elsewhere": false,
+   "found_by": [
+    "Midwest City"
+   ],
+   "score": 4,
+   "first_seen": "2026-12-09",
+   "comments": 0
   },
   {
    "id": "6YLnzIx0bxM",
@@ -24609,6 +25014,7 @@
     "Kingfisher County",
     "Lincoln County",
     "McClain County",
+    "Midwest City",
     "Moore",
     "Newcastle",
     "Norman",
